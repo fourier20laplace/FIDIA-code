@@ -1,0 +1,6 @@
+logs
+.vscode
+.env
+*.pyc
+*.so
+*.patch
