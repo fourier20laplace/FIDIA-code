@@ -31,9 +31,15 @@ CUDA_VISIBLE_DEVICES=0,1 accelerate launch --config_file config/multi_gpu.yaml -
 
 To launch the training for ablation studies, use the execution command provided in `FIDIA/scripts/train.sh`.
 
-## License
-No commercial use of the model or data; see LICENSE for details.
+## License and Acknowledgments
 
+No commercial use of the model or data; see LICENSE for details.
+It incorporates code and architecture from the following open-source projects:
+
+* **OpenFold**: Developed by AlQuraishi Laboratory. Licensed under the **Apache License 2.0**. Original repository: [aqlaboratory/openfold](https://github.com/aqlaboratory/openfold).
+* **ProteinMPNN**: Developed by Dauparas et al. (Baker Lab). Licensed under the **MIT License**. Original repository: [dauparas/ProteinMPNN](https://github.com/dauparas/ProteinMPNN).
+
+We express our gratitude to the authors for generously sharing their code and weights with the community.
 ## Citation
 Please cite the following paper when referencing FIDIA:
 
